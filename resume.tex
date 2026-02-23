@@ -1,0 +1,147 @@
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[left=0.7in,right=0.7in,top=0.7in,bottom=0.7in]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{fontenc}
+\usepackage{lmodern}
+\usepackage{fontawesome5}
+\usepackage[hidelinks]{hyperref}
+
+\renewcommand{\familydefault}{\sfdefault}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\setlist[itemize]{noitemsep, topsep=2pt}
+
+\pagenumbering{gobble}
+
+\begin{document}
+
+%======================
+% HEADER
+%======================
+
+\begin{center}
+{\Large \textbf{Lijin Wilson}} \\
+\vspace{4pt}
+\textbf{Phone:} +91-9847154712 \quad
+\textbf{Email:} lijinwilson2018@gmail.com \quad
+\textbf{LinkedIn:} www.linkedin.com/in/lijinwilson-vlsi \quad
+\textbf{GitHub:} https://github.com/LijinWilson
+\end{center}
+
+\vspace{-6pt}
+
+%======================
+\section*{PROFESSIONAL SUMMARY}
+
+M.Tech VLSI Design graduate with strong expertise in RTL design, digital logic design, CMOS VLSI, semiconductor device modeling, and verification methodologies. Hands-on experience in Verilog, SystemVerilog, Cadence Virtuoso, Visual TCAD, and Xilinx Vivado. Skilled in developing synthesizable RTL, writing testbenches, functional verification, and fault simulation.
+
+%======================
+\section*{Professional Experience}
+%======================
+
+\textbf{R \& D Engineer Intern} \hfill September 2025 -- July 2026 \\
+\textbf{LG Electronics India Ltd.:} Greater Noida, Uttarpradesh
+\begin{itemize}
+    \item PCB verification.
+    \item Design Lid locker jig that helps in opening LID of washing machine when the PCB becomes faulty.
+    \item Design SVC box, connector design for PCB using Siemens NX CAD. 
+    \item Maintain communication with vendors to ensure timely and accurate deliverables.
+\end{itemize}
+\vspace{4pt}
+\textbf{Software Engineer} \hfill February 2023 -- February 2024 \\
+\textbf{Polus Solutions Pvt. Ltd.} \hfill Thiruvananthapuram, Kerala
+\begin{itemize}[noitemsep, topsep=0pt]
+    \item Worked as a frontend developer, building dynamic web applications using AngularJS and ReactJS.
+    \item Designed and implemented responsive UI components, integrated RESTful APIs, and optimized application performance.
+    \item Collaborated with backend and QA teams to ensure seamless functionality, code quality, and timely project delivery.
+\end{itemize}
+\vspace{4pt}
+\textbf{Full Stack Developer Intern} \hfill August 2022 -- February 2023 \\
+\textbf{Luminar TechnoLab} \hfill Cochin, Kerala
+\begin{itemize}[noitemsep, topsep=0pt]
+    \item Gained hands-on experience in full stack web development.
+    \item Implemented RESTful API integration for dynamic data rendering.
+    \item Learned and applied AngularJS and ReactJS to develop responsive user interfaces.
+\end{itemize}
+%======================
+\section*{TECHNICAL SKILLS}
+
+\textbf{Languages:} \href{https://github.com/LijinWilson/verilog-practice}{Verilog}, SystemVerilog, C, Python \\
+\textbf{Verification:} UVM, assertions, DFT \\
+\textbf{EDA Tools:} Cadence Xcelium/NCSim, ModelSim, Xilinx Vivado \\
+\textbf{Scripting:} Python, TCL. \\
+\textbf{Fundamentals:} Digital electronics, CMOS VLSI Design, static timing analysis (STA), VLSI Design Testing
+
+%======================
+\section*{ACADEMIC PROJECTS}
+
+\textbf{Design of MIPS32 Processor} \hfill Xilinx Vivado
+\begin{itemize}[noitemsep, topsep=0pt]
+    \item Developed a 5-stage pipelined MIPS32 architecture with hazard detection, forwarding, and stalling mechanisms.
+    \item Verified functionality using Verilog testbenches and assembly programs to ensure correct instruction execution.
+    \item Designed modular units including ALU, Register File, Instruction Fetch, Decode, Memory, and Write Back stages.
+    \item Project is developer under course i done in NPTEL "hardware modelling using Verilog"
+\end{itemize}
+\textbf{Designed and Verified a Bi-Directional Shift Register with Mode Control} \hfill Xilinx Vivado
+\begin{itemize}[noitemsep, topsep=0pt]
+    \item Designed a parameterized serial data shift engine supporting left shift, right shift, hold, and parallel load operations.
+    \item Built a class-based SystemVerilog testbench for functional validation.
+    \item Verified functionality across corner cases including continuous shifting, reset conditions, and mode transitions.
+\end{itemize}
+\vspace{4pt}
+\textbf{SRAM Cell Design} \hfill Cadence Virtuoso/Assura
+\begin{itemize}[noitemsep, topsep=0pt]
+    \item Designed and simulated a 6T SRAM cell at schematic level using Cadence Virtuoso.
+    \item Performed transient analysis to validate read/write stability and functionality.
+    \item Performed physical verification including DRC and LVS checks using Cadence Assura.
+\end{itemize}
+\vspace{4pt}
+\textbf{Design of Negative Capacitance Tunnel FET (NCTFET)} \hfill Visual TCAD
+\begin{itemize}[noitemsep, topsep=0pt]
+    \item Designed a 20\,nm gate length NCTFET device structure using Visual TCAD.
+    \item Conducted electrical simulations to analyze transfer and output characteristics.
+    \item Evaluated the impact of structural parameters on device performance and electrostatic behavior.
+\end{itemize}
+\vspace{4pt}
+\textbf{CMOS Gilbert Cell Mixer Design and Verification} \hfill Cadence Virtuoso
+\begin{itemize}[noitemsep, topsep=0pt]
+    \item Designed a CMOS double-balanced Gilbert cell mixer including RF, LO, and IF stages.
+    \item Implemented full-custom layout and ensured schematic-layout consistency through DRC and LVS verification.
+    \item Validated mixer performance using frequency-domain simulations and post-layout parasitic extraction analysis.
+\end{itemize}
+\textbf{Parallel Fault Simulation in Multiplexer} \hfill Xilinx Vivado
+\begin{itemize}
+    \item Implemented 2x1 and 4x1 multiplexers in Verilog.
+    \item Developed parallel fault simulation approach to detect stuck-at faults efficiently.
+    \item Reduced simulation runtime compared to serial fault simulation methodology.
+\end{itemize}
+\textbf{FSM-Based Urban Traffic Management Controller} \hfill Xilinx Vivado
+\begin{itemize}[noitemsep, topsep=0pt]
+    \item Designed a modular traffic management controller 
+    using a finite state machine (FSM) architecture in SystemVerilog.
+    \item Verified functionality using self-checking testbench and multiple corner-case scenarios.
+\end{itemize}
+
+
+
+%======================
+\section*{EDUCATION}
+
+\textbf{M.Tech - VLSI Design} \hfill 2024 -- 2026 \\
+Lovely Professional University, Phagwara, Punjab \\
+CGPA: 8.32/10 \\[6pt]
+\textbf{B.Tech in Electronics and Communication Engineering} \hfill 2018 -- 2022 \\
+Mar Baselios Christian College of Engineering and Technology, Idukki, Kerala \\
+CGPA: 7.13/10 \\[6pt]
+\textbf{Higher Secondary} \hfill 2016 -- 2018 \\
+Catholicate Higher Secodary School, Pathanamthitta, Kerala \\
+Percentage: 85 \\[6pt]
+\textbf{Higher Secondary} \\
+Arya Bharathy High School, Kerala \\
+Percentage: 97 \\[6pt]
+
+
+\end{document}
